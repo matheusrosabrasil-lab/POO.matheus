@@ -1,0 +1,24 @@
+Roteiro rápido – Apresentação de POO
+1. Introdução
+
+"Professor, meu projeto é um sistema de atendimento médico desenvolvido em Java, integrado ao banco de dados MySQL."
+
+2. Organização
+
+"O projeto foi dividido em camadas:
+- Model: representa os objetos.
+- DAO: realiza as operações no banco.
+- Service: contém as regras de negócio.
+- Exception: trata os erros.
+- DB: faz a conexão com o banco."
+3. Orientação a objetos
+
+"Utilizei herança, encapsulamento, abstração e polimorfismo. Por exemplo, Médico, Paciente e Secretária herdam da classe Usuario."
+
+4. Demonstração
+
+"Agora vou mostrar o sistema funcionando, realizando cadastro de usuários, listagem, agendamento, cancelamento e registro de atendimentos."
+
+5. Encerramento
+
+"Com isso, consegui implementar as funcionalidades do sistema, integrar Java com MySQL e organizar o código utilizando os conceitos de programação orientada a objetos. Obrigado!"

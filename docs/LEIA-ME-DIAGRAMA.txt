@@ -1,0 +1,1 @@
+Diagrama UML da primeira entrega. Mostra Usuario abstrata, as subclasses Medico, Secretaria e Paciente, a associação de Consulta com Paciente e Medico e os enums Perfil e StatusConsulta.\n
